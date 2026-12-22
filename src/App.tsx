@@ -352,7 +352,12 @@ export function App() {
                 />
               )}
               {tab === 'export' && (
-                <RepoExportTab analysis={scoredRepo} strategy={activeRepoStrategy} />
+                <RepoExportTab
+                  analysis={scoredRepo}
+                  strategy={activeRepoStrategy}
+                  allStrategies={repoStrategies}
+                  onSelectStrategy={setSelectedRepoStrategyId}
+                />
               )}
             </>
           )}
@@ -380,7 +385,12 @@ export function App() {
                 <SingleFileDiffTab analysis={scoredFile} strategy={activeFileStrategy} />
               )}
               {tab === 'export' && (
-                <SingleFileExportTab analysis={scoredFile} strategy={activeFileStrategy} />
+                <SingleFileExportTab
+                  analysis={scoredFile}
+                  strategy={activeFileStrategy}
+                  allStrategies={fileStrategies}
+                  onSelectStrategy={setSelectedFileStrategyId}
+                />
               )}
             </>
           )}

@@ -17,7 +17,10 @@ Everything runs in your browser. No uploads leave your machine (except when expl
   - Repositories default to an adaptive shallow flattening pass that removes barrel re-exports, splits monolithic files, isolates cold/orphan files, and rewrites relative imports.
   - Tabular/JSON single files empirically benchmark Columnar SoA and Dictionary Interning via `performance.now()` and auto-select the faster layout.
 - **Switchable alternatives** — instantly re-score, diff, and compare every option side by side.
-- **Actionable exports** — download the restructured `.zip` (with rewritten imports, `BDSA_MIGRATION_REPORT.md`, `bdsa-move-manifest.json`, and a dry-run-capable `apply-restructure.mjs` script), copy an AI refactor prompt, or export transformed single-file bundles and TypeScript interfaces.
+- **Actionable copies & architecture**
+  - **Create folder/file copy** directly on disk via the File System Access API (Chrome/Edge), leaving your original untouched — with automatic `.zip`/download fallback in other browsers.
+  - **Target any provided score** directly from the **Export** tab's ranked score list to generate a copy or inspect its `ARCHITECTURE.md` blueprint (ASCII tree, directory roles, migration checklist, and schema contract).
+  - Download the restructured `.zip` (with rewritten imports, `ARCHITECTURE.md`, `BDSA_MIGRATION_REPORT.md`, `bdsa-move-manifest.json`, and a safe copy-by-default `apply-restructure.mjs` script supporting `--dry-run` and `--in-place`), or copy an AI refactor prompt.
 - **Live tuning** — adjust the 6 scoring weights, B-Tree branching factor (`k`), max depth cap, barrel elimination, and monolith splitting.
 
 ---
